@@ -1,0 +1,14 @@
+{
+  "name":"highsfield",
+  "version":"1.0.0",
+  "description":"Node.js client for the Highsfield image and video generation API with credit quotes, reference uploads and task polling",
+  "homepage":"https://highsfield.com/developers",
+  "keywords":["highsfield","ai-video","ai-image","text-to-video","image-to-video","sdk"],
+  "license":"UNLICENSED",
+  "main":"index.js",
+  "types":"index.d.ts",
+  "files":["index.js","index.d.ts"],
+  "scripts":{"test":"node --test"},
+  "engines":{"node":">=20"},
+  "publishConfig":{"access":"public","registry":"https://registry.npmjs.org/"}
+}
